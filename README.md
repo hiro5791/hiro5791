@@ -12,7 +12,7 @@ More apps and tools: [tekuteku.online](https://tekuteku.online/en/2026/09/20/my-
 
 ### Support
 
-Everything here is free and stays free. If a tool saves you time, you can leave a tip on [Ko-fi](https://ko-fi.com/hiro5791). It is entirely optional and unlocks nothing.
+Everything here is free and stays free. If a tool saves you time, you can leave a tip on [Ko-fi](https://ko-fi.com/hiro5791) or [GitHub Sponsors](https://github.com/sponsors/hiro5791). It is entirely optional and unlocks nothing.
 
 ---
 
@@ -30,4 +30,4 @@ Windows 向けの、ひとつの仕事をきちんとこなす小さな無料ツ
 
 ### 寄付
 
-どれも無料で、これからも無料です。役に立ったら [Ko-fi](https://ko-fi.com/hiro5791) から寄付できます。寄付は任意で、寄付によって機能が増えることはありません。
+どれも無料で、これからも無料です。役に立ったら [Ko-fi](https://ko-fi.com/hiro5791) または [GitHub Sponsors](https://github.com/sponsors/hiro5791) から寄付できます。寄付は任意で、寄付によって機能が増えることはありません。
